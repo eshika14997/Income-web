@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Income-web/static/css/main.e6c13ad2.css",
+    "main.js": "/Income-web/static/js/main.899e79e8.js",
+    "static/js/453.538ef79b.chunk.js": "/Income-web/static/js/453.538ef79b.chunk.js",
+    "index.html": "/Income-web/index.html",
+    "main.e6c13ad2.css.map": "/Income-web/static/css/main.e6c13ad2.css.map",
+    "main.899e79e8.js.map": "/Income-web/static/js/main.899e79e8.js.map",
+    "453.538ef79b.chunk.js.map": "/Income-web/static/js/453.538ef79b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.899e79e8.js"
+  ]
+}
